@@ -1,0 +1,96 @@
+category,item,metric,value,unit
+symmetric_encrypt,AES-256-GCM (1024B),throughput,20.54,MB/s
+symmetric_encrypt,AES-256-GCM (16384B),throughput,290.18,MB/s
+symmetric_encrypt,AES-256-GCM (262144B),throughput,1649.25,MB/s
+symmetric_encrypt,AES-256-GCM (1048576B),throughput,1596.22,MB/s
+symmetric_encrypt,AES-256-GCM (4194304B),throughput,1769.11,MB/s
+symmetric_decrypt,AES-256-GCM (1024B),throughput,21.11,MB/s
+symmetric_decrypt,AES-256-GCM (16384B),throughput,292.51,MB/s
+symmetric_decrypt,AES-256-GCM (262144B),throughput,1769.91,MB/s
+symmetric_decrypt,AES-256-GCM (1048576B),throughput,1653.88,MB/s
+symmetric_decrypt,AES-256-GCM (4194304B),throughput,1746.08,MB/s
+symmetric_encrypt,AES-128-EAX (1024B),throughput,7.45,MB/s
+symmetric_encrypt,AES-128-EAX (16384B),throughput,101.28,MB/s
+symmetric_encrypt,AES-128-EAX (262144B),throughput,544.93,MB/s
+symmetric_encrypt,AES-128-EAX (1048576B),throughput,496.31,MB/s
+symmetric_encrypt,AES-128-EAX (4194304B),throughput,477.38,MB/s
+symmetric_decrypt,AES-128-EAX (1024B),throughput,7.41,MB/s
+symmetric_decrypt,AES-128-EAX (16384B),throughput,105.62,MB/s
+symmetric_decrypt,AES-128-EAX (262144B),throughput,545.5,MB/s
+symmetric_decrypt,AES-128-EAX (1048576B),throughput,501.28,MB/s
+symmetric_decrypt,AES-128-EAX (4194304B),throughput,579.49,MB/s
+symmetric_encrypt,AES-256-EAX (1024B),throughput,7.33,MB/s
+symmetric_encrypt,AES-256-EAX (16384B),throughput,99.69,MB/s
+symmetric_encrypt,AES-256-EAX (262144B),throughput,464.0,MB/s
+symmetric_encrypt,AES-256-EAX (1048576B),throughput,444.2,MB/s
+symmetric_encrypt,AES-256-EAX (4194304B),throughput,482.47,MB/s
+symmetric_decrypt,AES-256-EAX (1024B),throughput,7.76,MB/s
+symmetric_decrypt,AES-256-EAX (16384B),throughput,101.46,MB/s
+symmetric_decrypt,AES-256-EAX (262144B),throughput,460.65,MB/s
+symmetric_decrypt,AES-256-EAX (1048576B),throughput,431.92,MB/s
+symmetric_decrypt,AES-256-EAX (4194304B),throughput,480.31,MB/s
+symmetric_encrypt,3DES-CBC (1024B),throughput,9.26,MB/s
+symmetric_encrypt,3DES-CBC (16384B),throughput,11.66,MB/s
+symmetric_encrypt,3DES-CBC (262144B),throughput,12.1,MB/s
+symmetric_encrypt,3DES-CBC (1048576B),throughput,11.98,MB/s
+symmetric_encrypt,3DES-CBC (4194304B),throughput,12.05,MB/s
+symmetric_decrypt,3DES-CBC (1024B),throughput,9.41,MB/s
+symmetric_decrypt,3DES-CBC (16384B),throughput,11.71,MB/s
+symmetric_decrypt,3DES-CBC (262144B),throughput,12.2,MB/s
+symmetric_decrypt,3DES-CBC (1048576B),throughput,11.78,MB/s
+symmetric_decrypt,3DES-CBC (4194304B),throughput,11.96,MB/s
+symmetric_encrypt,DES-CBC (1024B),throughput,25.29,MB/s
+symmetric_encrypt,DES-CBC (16384B),throughput,33.8,MB/s
+symmetric_encrypt,DES-CBC (262144B),throughput,34.22,MB/s
+symmetric_encrypt,DES-CBC (1048576B),throughput,29.06,MB/s
+symmetric_encrypt,DES-CBC (4194304B),throughput,32.6,MB/s
+symmetric_decrypt,DES-CBC (1024B),throughput,26.85,MB/s
+symmetric_decrypt,DES-CBC (16384B),throughput,34.74,MB/s
+symmetric_decrypt,DES-CBC (262144B),throughput,34.8,MB/s
+symmetric_decrypt,DES-CBC (1048576B),throughput,33.88,MB/s
+symmetric_decrypt,DES-CBC (4194304B),throughput,34.69,MB/s
+encryption_worker,1000x1KB,throughput,7.28,MB/s
+encryption_worker,100x64KB,throughput,240.7,MB/s
+asymmetric,RSA-2048 keygen,median_latency,160.0374,ms
+asymmetric,RSA-2048 encrypt_or_kex,median_latency,0.2208,ms
+asymmetric,RSA-2048 decrypt,median_latency,11.1401,ms
+asymmetric,RSA-2048 sign,median_latency,11.2127,ms
+asymmetric,RSA-2048 verify,median_latency,0.2052,ms
+asymmetric,RSA-3072 keygen,median_latency,217.454,ms
+asymmetric,RSA-3072 encrypt_or_kex,median_latency,0.2703,ms
+asymmetric,RSA-3072 decrypt,median_latency,24.9344,ms
+asymmetric,RSA-3072 sign,median_latency,25.008,ms
+asymmetric,RSA-3072 verify,median_latency,0.2531,ms
+asymmetric,ECC-P256 keygen,median_latency,0.3825,ms
+asymmetric,ECC-P256 encrypt_or_kex,median_latency,0.6474,ms
+asymmetric,ECC-P256 decrypt,median_latency,0.6412,ms
+asymmetric,ECC-P256 sign,median_latency,0.4537,ms
+asymmetric,ECC-P256 verify,median_latency,0.3459,ms
+hashing,MD5 (16384B),throughput,852.45,MB/s
+hashing,MD5 (262144B),throughput,904.73,MB/s
+hashing,MD5 (1048576B),throughput,912.49,MB/s
+hashing,MD5 (4194304B),throughput,896.89,MB/s
+hashing,SHA-256 (16384B),throughput,1786.28,MB/s
+hashing,SHA-256 (262144B),throughput,1995.58,MB/s
+hashing,SHA-256 (1048576B),throughput,2023.83,MB/s
+hashing,SHA-256 (4194304B),throughput,1985.38,MB/s
+hashing,SHA-512 (16384B),throughput,896.55,MB/s
+hashing,SHA-512 (262144B),throughput,962.67,MB/s
+hashing,SHA-512 (1048576B),throughput,944.35,MB/s
+hashing,SHA-512 (4194304B),throughput,930.28,MB/s
+hashing,HMAC-SHA256 (16384B),throughput,1276.0,MB/s
+hashing,HMAC-SHA256 (262144B),throughput,1966.25,MB/s
+hashing,HMAC-SHA256 (1048576B),throughput,1953.1,MB/s
+hashing,HMAC-SHA256 (4194304B),throughput,2004.46,MB/s
+scrypt_kdf,N=4096,median_latency,47.8981,ms
+scrypt_kdf,N=8192,median_latency,95.8948,ms
+scrypt_kdf,N=16384,median_latency,190.9492,ms
+scrypt_kdf,N=32768,median_latency,388.1672,ms
+scrypt_kdf,N=65536,median_latency,763.7101,ms
+tcp_handshake,ECDHE-P256-AES256-GCM_Cert,median_latency,11.7761,ms
+tcp_handshake,RSA-OAEP-AES128-EAX_Password,median_latency,33.8013,ms
+tcp_rtt,Plaintext_Baseline,median_latency,0.0917,ms
+tcp_rtt,AES-256-GCM_Record,median_latency,0.6389,ms
+tcp_rtt,AES-128-EAX_Record,median_latency,1.0168,ms
+tcp_file_1mb,upload,median_latency,38.9546,ms
+tcp_file_1mb,download,median_latency,36.0214,ms

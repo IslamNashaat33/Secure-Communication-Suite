@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "secure_comm_suite"
+version = "1.0.0"
+description = "Secure Communication Suite: Cryptographic primitives, key management, authentication, and secured network services."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "pycryptodome>=3.20.0",
+    "cryptography>=42.0.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0.0",
+]
+
+[project.scripts]
+secure-comm = "secure_comm.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+# DES/3DES/MD5 are exercised on purpose as legacy baselines; their warnings are asserted
+# explicitly in test_legacy_algorithms_emit_warnings.
+filterwarnings = ["ignore::secure_comm.exceptions.LegacyAlgorithmWarning"]
